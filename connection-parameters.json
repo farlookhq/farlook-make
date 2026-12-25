@@ -1,0 +1,9 @@
+[
+  {
+    "name": "apiKey",
+    "label": "API key",
+    "type": "password",
+    "required": true,
+    "help": "Create a scoped key at [Farlook](https://farlook.dev/dashboard/keys). Enter only the key, without Bearer."
+  }
+]

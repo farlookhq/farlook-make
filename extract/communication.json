@@ -1,0 +1,19 @@
+{
+  "url": "/extract",
+  "method": "POST",
+  "type": "json",
+  "body": {
+    "url": "{{parameters.url}}",
+    "formats": [
+      "markdown"
+    ]
+  },
+  "response": {
+    "output": {
+      "request_id": "{{body.request_id}}",
+      "title": "{{body.data[1].title}}",
+      "url": "{{body.data[1].url}}",
+      "markdown": "{{body.data[1].content.markdown}}"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "title",
+    "label": "Title",
+    "type": "text"
+  },
+  {
+    "name": "url",
+    "label": "URL",
+    "type": "url"
+  },
+  {
+    "name": "content",
+    "label": "Excerpt",
+    "type": "text"
+  },
+  {
+    "name": "score",
+    "label": "Score",
+    "type": "number"
+  },
+  {
+    "name": "engine",
+    "label": "Engine",
+    "type": "text"
+  }
+]

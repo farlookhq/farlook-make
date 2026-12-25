@@ -1,0 +1,12 @@
+{
+  "body": {
+    "authenticated": true,
+    "scopes": [
+      "search"
+    ]
+  },
+  "headers": {
+    "content-type": "application/json"
+  },
+  "statusCode": 200
+}

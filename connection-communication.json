@@ -1,0 +1,18 @@
+{
+  "url": "https://farlook.dev/v1/auth/status",
+  "method": "GET",
+  "headers": {
+    "Authorization": "Bearer {{parameters.apiKey}}"
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.authorization"
+    ]
+  },
+  "response": {
+    "valid": "{{statusCode === 200 && body.authenticated === true}}",
+    "error": {
+      "message": "[{{statusCode}}] {{ifempty(body.message, body.error)}}"
+    }
+  }
+}

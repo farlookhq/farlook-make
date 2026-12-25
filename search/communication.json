@@ -1,0 +1,14 @@
+{
+  "url": "/search",
+  "method": "POST",
+  "type": "json",
+  "body": {
+    "query": "{{parameters.query}}",
+    "max_results": "{{parameters.limit}}"
+  },
+  "response": {
+    "output": "{{item}}",
+    "iterate": "{{body.results}}",
+    "limit": "{{parameters.limit}}"
+  }
+}

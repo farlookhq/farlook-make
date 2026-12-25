@@ -1,0 +1,20 @@
+[
+  {
+    "name": "query",
+    "label": "Query",
+    "type": "text",
+    "required": true
+  },
+  {
+    "name": "limit",
+    "label": "Limit",
+    "type": "uinteger",
+    "required": true,
+    "default": 3,
+    "validate": {
+      "min": 1,
+      "max": 10
+    },
+    "help": "Enter a value between 1 and 10."
+  }
+]

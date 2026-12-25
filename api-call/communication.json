@@ -1,0 +1,19 @@
+{
+  "url": "https://farlook.dev/{{parameters.url}}",
+  "method": "{{parameters.method}}",
+  "type": "text",
+  "body": "{{parameters.body}}",
+  "qs": {
+    "{{...}}": "{{toCollection(parameters.qs, 'key', 'value')}}"
+  },
+  "headers": {
+    "{{...}}": "{{toCollection(parameters.headers, 'key', 'value')}}"
+  },
+  "response": {
+    "output": {
+      "body": "{{body}}",
+      "headers": "{{headers}}",
+      "statusCode": "{{statusCode}}"
+    }
+  }
+}

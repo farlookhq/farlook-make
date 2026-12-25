@@ -1,0 +1,21 @@
+[
+  {
+    "name": "url",
+    "label": "URL",
+    "type": "url",
+    "required": true,
+    "help": "Enter a public HTTP or HTTPS URL without credentials."
+  },
+  {
+    "name": "maxPages",
+    "label": "Maximum pages",
+    "type": "uinteger",
+    "required": true,
+    "default": 3,
+    "validate": {
+      "min": 1,
+      "max": 20
+    },
+    "help": "Enter a value between 1 and 20."
+  }
+]

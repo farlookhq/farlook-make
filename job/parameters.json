@@ -1,0 +1,11 @@
+[
+  {
+    "name": "jobId",
+    "label": "Job ID",
+    "type": "text",
+    "required": true,
+    "validate": {
+      "pattern": "^[A-Za-z0-9_-]+$"
+    }
+  }
+]

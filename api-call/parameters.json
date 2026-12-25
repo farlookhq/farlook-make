@@ -1,0 +1,85 @@
+[
+  {
+    "name": "url",
+    "label": "URL",
+    "type": "text",
+    "required": true,
+    "help": "Enter a path relative to `https://farlook.dev`. For example: `/v1/auth/status`.",
+    "validate": {
+      "pattern": "^/v[0-9]+/[A-Za-z0-9_/-]+$"
+    }
+  },
+  {
+    "name": "method",
+    "label": "Method",
+    "type": "select",
+    "required": true,
+    "default": "GET",
+    "options": [
+      {
+        "value": "GET",
+        "label": "GET"
+      },
+      {
+        "value": "POST",
+        "label": "POST"
+      },
+      {
+        "value": "PUT",
+        "label": "PUT"
+      },
+      {
+        "value": "PATCH",
+        "label": "PATCH"
+      },
+      {
+        "value": "DELETE",
+        "label": "DELETE"
+      }
+    ]
+  },
+  {
+    "name": "headers",
+    "label": "Headers",
+    "type": "array",
+    "spec": [
+      {
+        "name": "key",
+        "label": "Key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "value",
+        "label": "Value",
+        "type": "text",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "qs",
+    "label": "Query string",
+    "type": "array",
+    "spec": [
+      {
+        "name": "key",
+        "label": "Key",
+        "type": "text",
+        "required": true
+      },
+      {
+        "name": "value",
+        "label": "Value",
+        "type": "text",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "body",
+    "label": "Body",
+    "type": "any",
+    "help": "JSON request body. Use the connection for authorization."
+  }
+]

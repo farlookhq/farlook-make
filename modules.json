@@ -1,0 +1,32 @@
+{
+  "search": {
+    "type": "search",
+    "label": "Search the web",
+    "description": "Returns a list of public web pages matching a query.",
+    "connection": "apiKey"
+  },
+  "extract": {
+    "type": "action",
+    "label": "Extract a page",
+    "description": "Extracts the Markdown content of a public URL.",
+    "connection": "apiKey"
+  },
+  "crawl": {
+    "type": "action",
+    "label": "Start a crawl",
+    "description": "Starts a bounded crawl and returns a job ID.",
+    "connection": "apiKey"
+  },
+  "job": {
+    "type": "action",
+    "label": "Get a job",
+    "description": "Retrieves a background job and its result when available.",
+    "connection": "apiKey"
+  },
+  "api-call": {
+    "type": "universal",
+    "label": "Make an API call",
+    "description": "Performs an arbitrary authorized API call.",
+    "connection": "apiKey"
+  }
+}

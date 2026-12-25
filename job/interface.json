@@ -1,0 +1,47 @@
+[
+  {
+    "name": "id",
+    "label": "Job ID",
+    "type": "text"
+  },
+  {
+    "name": "type",
+    "label": "Job type",
+    "type": "text"
+  },
+  {
+    "name": "status",
+    "label": "Status",
+    "type": "text"
+  },
+  {
+    "name": "credits_reserved",
+    "label": "Reserved credits",
+    "type": "number"
+  },
+  {
+    "name": "credits_charged",
+    "label": "Charged credits",
+    "type": "number"
+  },
+  {
+    "name": "created_at",
+    "label": "Created at",
+    "type": "date"
+  },
+  {
+    "name": "updated_at",
+    "label": "Updated at",
+    "type": "date"
+  },
+  {
+    "name": "result",
+    "label": "Result",
+    "type": "any"
+  },
+  {
+    "name": "error",
+    "label": "Error",
+    "type": "any"
+  }
+]

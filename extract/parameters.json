@@ -1,0 +1,9 @@
+[
+  {
+    "name": "url",
+    "label": "URL",
+    "type": "url",
+    "required": true,
+    "help": "Enter a public HTTP or HTTPS URL without credentials."
+  }
+]
