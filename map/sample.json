@@ -1,0 +1,9 @@
+{
+  "id": "job_example",
+  "type": "map",
+  "status": "pending",
+  "credits_reserved": 1,
+  "credits_charged": 0,
+  "created_at": "2026-09-24T12:00:00+00:00",
+  "updated_at": "2026-09-24T12:00:00+00:00"
+}

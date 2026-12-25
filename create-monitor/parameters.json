@@ -1,0 +1,49 @@
+[
+  {
+    "name": "url",
+    "label": "URL",
+    "type": "url",
+    "required": true,
+    "help": "Public HTTP(S) URL without credentials."
+  },
+  {
+    "name": "confirm",
+    "label": "Confirm",
+    "type": "boolean",
+    "required": true,
+    "help": "Allow this change. Stopping a monitor deletes its history.",
+    "default": false
+  },
+  {
+    "name": "interval_seconds",
+    "label": "Interval seconds",
+    "type": "uinteger",
+    "required": true,
+    "help": "Recurring interval in seconds. Each successful page check uses credits. Range: 300–86400.",
+    "validate": {
+      "min": 300,
+      "max": 86400
+    },
+    "default": 3600
+  },
+  {
+    "name": "max_pages",
+    "label": "Max pages",
+    "type": "uinteger",
+    "required": true,
+    "help": "Max pages Range: 1–500.",
+    "validate": {
+      "min": 1,
+      "max": 500
+    },
+    "default": 1
+  },
+  {
+    "name": "send_alerts",
+    "label": "Send alerts",
+    "type": "boolean",
+    "required": true,
+    "help": "Use only the alert destinations configured by the operator.",
+    "default": false
+  }
+]

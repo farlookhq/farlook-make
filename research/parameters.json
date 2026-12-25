@@ -1,0 +1,65 @@
+[
+  {
+    "name": "query",
+    "label": "Query",
+    "type": "text",
+    "required": true,
+    "help": "Public search terms or research question."
+  },
+  {
+    "name": "mode",
+    "label": "Mode",
+    "type": "select",
+    "required": true,
+    "help": "Research reserves credits. Choose mini or pro. Choices: mini, pro.",
+    "options": [
+      {
+        "value": "mini",
+        "label": "Mini"
+      },
+      {
+        "value": "pro",
+        "label": "Pro"
+      }
+    ],
+    "default": "mini"
+  },
+  {
+    "name": "idempotency_key",
+    "label": "Idempotency key",
+    "type": "text",
+    "required": false,
+    "help": "Reuse only when retrying an identical request.",
+    "validate": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    }
+  },
+  {
+    "name": "formats",
+    "label": "Output formats",
+    "type": "select",
+    "multiple": true,
+    "required": true,
+    "default": [
+      "markdown"
+    ],
+    "options": [
+      {
+        "label": "MARKDOWN",
+        "value": "markdown"
+      },
+      {
+        "label": "HTML",
+        "value": "html"
+      },
+      {
+        "label": "TEXT",
+        "value": "text"
+      }
+    ],
+    "validate": {
+      "minItems": 1,
+      "maxItems": 3
+    }
+  }
+]

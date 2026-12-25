@@ -1,0 +1,19 @@
+{
+  "requestId": "example",
+  "usage": {
+    "credits": 1
+  },
+  "results": [
+    {
+      "id": "https://farlook.example/",
+      "url": "https://farlook.example/",
+      "capturedAt": "2024-08-12T12:00:00.000Z"
+    }
+  ],
+  "statuses": [
+    {
+      "id": "https://farlook.example/",
+      "status": "success"
+    }
+  ]
+}

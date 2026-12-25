@@ -1,0 +1,17 @@
+{
+  "url": "/contents",
+  "method": "POST",
+  "headers": {
+    "Idempotency-Key": "{{parameters.idempotency_key}}"
+  },
+  "type": "json",
+  "body": {
+    "ids": "{{parameters.ids}}",
+    "snapshotAsOf": "{{parameters.snapshot_as_of}}",
+    "text": "{{parameters.text}}",
+    "{{...}}": "{{pick(parseJSON(ifempty(parameters.options_json, '{}')), 'summary', 'highlights')}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

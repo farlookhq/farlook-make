@@ -18,5 +18,10 @@
     "name": "markdown",
     "label": "Markdown",
     "type": "text"
+  },
+  {
+    "name": "data",
+    "label": "Data",
+    "type": "any"
   }
 ]

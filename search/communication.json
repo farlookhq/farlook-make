@@ -4,11 +4,21 @@
   "type": "json",
   "body": {
     "query": "{{parameters.query}}",
-    "max_results": "{{parameters.limit}}"
+    "max_results": "{{parameters.limit}}",
+    "search_depth": "{{parameters.search_depth}}",
+    "formats": "{{parameters.formats}}"
   },
   "response": {
-    "output": "{{item}}",
+    "output": {
+      "{{...}}": "{{item}}",
+      "request_id": "{{body.request_id}}",
+      "representations": "{{body.content}}",
+      "usage": "{{body.usage}}"
+    },
     "iterate": "{{body.results}}",
     "limit": "{{parameters.limit}}"
+  },
+  "headers": {
+    "Idempotency-Key": "{{parameters.idempotency_key}}"
   }
 }

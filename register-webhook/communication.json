@@ -1,0 +1,16 @@
+{
+  "url": "/jobs/{{encodeURL(parameters.job_id)}}/webhook",
+  "method": "POST",
+  "condition": "{{connection.allowWrites === true && parameters.confirm === true && connection.webhookUrl && connection.webhookSecret}}",
+  "headers": {
+    "Idempotency-Key": "{{parameters.idempotency_key}}"
+  },
+  "type": "json",
+  "body": {
+    "url": "{{connection.webhookUrl}}",
+    "secret": "{{connection.webhookSecret}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

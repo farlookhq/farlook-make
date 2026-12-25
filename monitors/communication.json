@@ -1,0 +1,7 @@
+{
+  "url": "/monitors",
+  "method": "GET",
+  "response": {
+    "output": "{{body}}"
+  }
+}

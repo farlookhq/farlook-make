@@ -1,0 +1,13 @@
+{
+  "url": "/logs",
+  "method": "GET",
+  "qs": {
+    "limit": "{{parameters.limit}}",
+    "cursor": "{{parameters.cursor}}",
+    "operation": "{{parameters.operation}}",
+    "status_code": "{{parameters.status_code}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

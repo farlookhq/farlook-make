@@ -1,0 +1,12 @@
+[
+  {
+    "name": "job_id",
+    "label": "Job ID",
+    "type": "text",
+    "required": true,
+    "help": "Job ID returned by a previous operation.",
+    "validate": {
+      "pattern": "^[a-zA-Z0-9_-]+$"
+    }
+  }
+]

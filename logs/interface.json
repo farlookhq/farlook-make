@@ -1,0 +1,12 @@
+[
+  {
+    "name": "logs",
+    "label": "Logs",
+    "type": "any"
+  },
+  {
+    "name": "next_cursor",
+    "label": "Next cursor",
+    "type": "any"
+  }
+]

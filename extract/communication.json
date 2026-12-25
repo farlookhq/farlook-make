@@ -4,16 +4,21 @@
   "type": "json",
   "body": {
     "url": "{{parameters.url}}",
-    "formats": [
-      "markdown"
-    ]
+    "formats": "{{parameters.formats}}",
+    "snapshotAsOf": "{{parameters.snapshot_as_of}}",
+    "include_raw_html": "{{parameters.include_raw_html}}",
+    "{{...}}": "{{pick(parseJSON(ifempty(parameters.options_json, '{}')), 'summary', 'highlights', 'schema')}}"
   },
   "response": {
     "output": {
       "request_id": "{{body.request_id}}",
       "title": "{{body.data[1].title}}",
       "url": "{{body.data[1].url}}",
-      "markdown": "{{body.data[1].content.markdown}}"
+      "markdown": "{{body.data[1].content.markdown}}",
+      "data": "{{body.data}}"
     }
+  },
+  "headers": {
+    "Idempotency-Key": "{{parameters.idempotency_key}}"
   }
 }

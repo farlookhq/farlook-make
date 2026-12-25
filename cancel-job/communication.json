@@ -1,0 +1,8 @@
+{
+  "url": "/jobs/{{encodeURL(parameters.job_id)}}/cancel",
+  "method": "POST",
+  "condition": "{{connection.allowWrites === true && parameters.confirm === true}}",
+  "response": {
+    "output": "{{body}}"
+  }
+}

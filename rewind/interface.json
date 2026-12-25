@@ -1,0 +1,92 @@
+[
+  {
+    "name": "request_id",
+    "label": "Request ID",
+    "type": "text"
+  },
+  {
+    "name": "usage",
+    "label": "Usage",
+    "type": "any"
+  },
+  {
+    "name": "url",
+    "label": "URL",
+    "type": "text"
+  },
+  {
+    "name": "captured_at",
+    "label": "Captured at",
+    "type": "text"
+  },
+  {
+    "name": "markdown",
+    "label": "Markdown",
+    "type": "text"
+  },
+  {
+    "name": "timeline",
+    "label": "Timeline",
+    "type": "any"
+  },
+  {
+    "name": "html",
+    "label": "Html",
+    "type": "any"
+  },
+  {
+    "name": "diff",
+    "label": "Diff",
+    "type": "any"
+  },
+  {
+    "name": "from",
+    "label": "From",
+    "type": "any"
+  },
+  {
+    "name": "to",
+    "label": "To",
+    "type": "any"
+  },
+  {
+    "name": "title",
+    "label": "Title",
+    "type": "any"
+  },
+  {
+    "name": "author",
+    "label": "Author",
+    "type": "any"
+  },
+  {
+    "name": "publishedDate",
+    "label": "Publisheddate",
+    "type": "any"
+  },
+  {
+    "name": "summary",
+    "label": "Summary",
+    "type": "any"
+  },
+  {
+    "name": "summarySource",
+    "label": "Summarysource",
+    "type": "any"
+  },
+  {
+    "name": "highlights",
+    "label": "Highlights",
+    "type": "any"
+  },
+  {
+    "name": "highlightsSource",
+    "label": "Highlightssource",
+    "type": "any"
+  },
+  {
+    "name": "sample",
+    "label": "Sample",
+    "type": "any"
+  }
+]

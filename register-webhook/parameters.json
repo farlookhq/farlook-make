@@ -1,0 +1,30 @@
+[
+  {
+    "name": "job_id",
+    "label": "Job ID",
+    "type": "text",
+    "required": true,
+    "help": "Job ID returned by a previous operation.",
+    "validate": {
+      "pattern": "^[a-zA-Z0-9_-]+$"
+    }
+  },
+  {
+    "name": "confirm",
+    "label": "Confirm",
+    "type": "boolean",
+    "required": true,
+    "help": "Allow this change. Stopping a monitor deletes its history.",
+    "default": false
+  },
+  {
+    "name": "idempotency_key",
+    "label": "Idempotency key",
+    "type": "text",
+    "required": false,
+    "help": "Reuse only when retrying an identical request.",
+    "validate": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    }
+  }
+]

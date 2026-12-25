@@ -6,12 +6,20 @@
   },
   "log": {
     "sanitize": [
-      "request.headers.authorization"
+      "request.headers.authorization",
+      "request.body.secret",
+      "request.body.url",
+      "request.body.alerts",
+      "request.body.alerts.webhook.secret",
+      "request.body.alerts.webhook.url",
+      "request.body.alerts.slack"
     ]
   },
   "response": {
     "error": {
       "message": "[{{statusCode}}] {{ifempty(body.message, body.error)}}"
     }
-  }
+  },
+  "followRedirects": false,
+  "followAllRedirects": false
 }

@@ -16,5 +16,61 @@
       "max": 10
     },
     "help": "Enter a value between 1 and 10."
+  },
+  {
+    "name": "search_depth",
+    "label": "Search depth",
+    "type": "select",
+    "required": true,
+    "help": "Search depth Choices: basic, advanced.",
+    "options": [
+      {
+        "value": "basic",
+        "label": "Basic"
+      },
+      {
+        "value": "advanced",
+        "label": "Advanced"
+      }
+    ],
+    "default": "basic"
+  },
+  {
+    "name": "idempotency_key",
+    "label": "Idempotency key",
+    "type": "text",
+    "required": false,
+    "help": "Reuse only when retrying an identical request.",
+    "validate": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    }
+  },
+  {
+    "name": "formats",
+    "label": "Output formats",
+    "type": "select",
+    "multiple": true,
+    "required": true,
+    "default": [
+      "markdown"
+    ],
+    "options": [
+      {
+        "label": "MARKDOWN",
+        "value": "markdown"
+      },
+      {
+        "label": "HTML",
+        "value": "html"
+      },
+      {
+        "label": "TEXT",
+        "value": "text"
+      }
+    ],
+    "validate": {
+      "minItems": 1,
+      "maxItems": 3
+    }
   }
 ]

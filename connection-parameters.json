@@ -5,5 +5,36 @@
     "type": "password",
     "required": true,
     "help": "Create a scoped key at [Farlook](https://farlook.dev/dashboard/keys). Enter only the key, without Bearer."
+  },
+  {
+    "name": "allowWrites",
+    "label": "Allowwrites",
+    "type": "boolean",
+    "default": false,
+    "help": "Allow confirmed monitor changes, cancellations and webhook registration."
+  },
+  {
+    "name": "webhookUrl",
+    "label": "Webhookurl",
+    "type": "password",
+    "help": "HTTPS callback URL for signed notifications."
+  },
+  {
+    "name": "webhookSecret",
+    "label": "Webhooksecret",
+    "type": "password",
+    "help": "Signing secret with 32 to 128 printable characters."
+  },
+  {
+    "name": "alertEmail",
+    "label": "Alertemail",
+    "type": "password",
+    "help": "Verified workspace email address."
+  },
+  {
+    "name": "slackUrl",
+    "label": "Slackurl",
+    "type": "password",
+    "help": "Slack incoming webhook URL."
   }
 ]

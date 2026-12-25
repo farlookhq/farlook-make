@@ -1,0 +1,13 @@
+{
+  "url": "/jobs",
+  "method": "GET",
+  "qs": {
+    "limit": "{{parameters.limit}}",
+    "cursor": "{{parameters.cursor}}",
+    "type": "{{parameters.job_type}}",
+    "status": "{{parameters.status}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "url": "/monitors/{{encodeURL(parameters.monitor_id)}}/history",
+  "method": "GET",
+  "qs": {
+    "before": "{{parameters.before}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

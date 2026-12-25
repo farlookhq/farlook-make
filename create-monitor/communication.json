@@ -1,0 +1,25 @@
+{
+  "url": "/monitors",
+  "method": "POST",
+  "condition": "{{connection.allowWrites === true && parameters.confirm === true}}",
+  "temp": {
+    "channels": {
+      "email": "{{connection.alertEmail}}",
+      "slack": "{{connection.slackUrl}}",
+      "webhook": {
+        "url": "{{connection.webhookUrl}}",
+        "secret": "{{connection.webhookSecret}}"
+      }
+    }
+  },
+  "type": "json",
+  "body": {
+    "url": "{{parameters.url}}",
+    "interval_seconds": "{{parameters.interval_seconds}}",
+    "max_pages": "{{parameters.max_pages}}",
+    "alerts": "{{if(parameters.send_alerts, if(connection.webhookUrl, temp.channels, omit(temp.channels, 'webhook')), undefined)}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "name": "attempts",
+    "label": "Attempts",
+    "type": "number"
+  },
+  {
+    "name": "delivered_at",
+    "label": "Delivered at",
+    "type": "any"
+  },
+  {
+    "name": "failed_at",
+    "label": "Failed at",
+    "type": "any"
+  },
+  {
+    "name": "next_attempt_at",
+    "label": "Next attempt at",
+    "type": "text"
+  }
+]

@@ -28,5 +28,107 @@
     "label": "Make an API call",
     "description": "Performs an arbitrary authorized API call.",
     "connection": "apiKey"
+  },
+  "map": {
+    "type": "action",
+    "label": "Map a website",
+    "description": "Discover page and sitemap URLs. Returns a job ID. Check the job later; requests reserve credits.",
+    "connection": "apiKey"
+  },
+  "research": {
+    "type": "action",
+    "label": "Start research",
+    "description": "Generate a source-linked report. Returns a job ID. Check the job later; requests reserve credits.",
+    "connection": "apiKey"
+  },
+  "batch-extract": {
+    "type": "action",
+    "label": "Extract multiple pages",
+    "description": "Extract a list of public pages. Returns a job ID. Check the job later; requests reserve credits.",
+    "connection": "apiKey"
+  },
+  "jobs": {
+    "type": "action",
+    "label": "List jobs",
+    "description": "List background jobs.",
+    "connection": "apiKey"
+  },
+  "cancel-job": {
+    "type": "action",
+    "label": "Cancel a job",
+    "description": "Cancel a job. Only on explicit user request with operator permission.",
+    "connection": "apiKey"
+  },
+  "register-webhook": {
+    "type": "action",
+    "label": "Register a webhook",
+    "description": "Register a completion webhook. Only on explicit user request with operator permission.",
+    "connection": "apiKey"
+  },
+  "webhook-status": {
+    "type": "action",
+    "label": "Get webhook status",
+    "description": "Read webhook delivery status.",
+    "connection": "apiKey"
+  },
+  "auth-status": {
+    "type": "action",
+    "label": "Check API key",
+    "description": "Check your API key.",
+    "connection": "apiKey"
+  },
+  "usage": {
+    "type": "action",
+    "label": "Get usage",
+    "description": "Read your workspace balance.",
+    "connection": "apiKey"
+  },
+  "logs": {
+    "type": "action",
+    "label": "List request logs",
+    "description": "List request logs.",
+    "connection": "apiKey"
+  },
+  "create-monitor": {
+    "type": "action",
+    "label": "Create a monitor",
+    "description": "Schedule page or site checks. Only on explicit user request with operator permission. Recurring checks use credits.",
+    "connection": "apiKey"
+  },
+  "monitors": {
+    "type": "action",
+    "label": "List monitors",
+    "description": "List workspace monitors.",
+    "connection": "apiKey"
+  },
+  "get-monitor": {
+    "type": "action",
+    "label": "Get a monitor",
+    "description": "Inspect a monitor and its pages.",
+    "connection": "apiKey"
+  },
+  "stop-monitor": {
+    "type": "action",
+    "label": "Stop a monitor",
+    "description": "Stop a monitor and delete its history. Only on explicit user request with operator permission.",
+    "connection": "apiKey"
+  },
+  "monitor-history": {
+    "type": "action",
+    "label": "Get monitor history",
+    "description": "Read change history and alert status.",
+    "connection": "apiKey"
+  },
+  "contents": {
+    "type": "action",
+    "label": "Read archived pages",
+    "description": "Read archived pages.",
+    "connection": "apiKey"
+  },
+  "rewind": {
+    "type": "action",
+    "label": "Rewind a page",
+    "description": "Inspect page history.",
+    "connection": "apiKey"
   }
 }

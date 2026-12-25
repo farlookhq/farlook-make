@@ -1,0 +1,7 @@
+{
+  "url": "/monitors/{{encodeURL(parameters.monitor_id)}}",
+  "method": "GET",
+  "response": {
+    "output": "{{body}}"
+  }
+}

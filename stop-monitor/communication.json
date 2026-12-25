@@ -1,0 +1,8 @@
+{
+  "url": "/monitors/{{encodeURL(parameters.monitor_id)}}",
+  "method": "DELETE",
+  "condition": "{{connection.allowWrites === true && parameters.confirm === true}}",
+  "response": {
+    "output": "{{body}}"
+  }
+}

@@ -6,7 +6,7 @@
     "required": true,
     "help": "Enter a path relative to `https://farlook.dev`. For example: `/v1/auth/status`.",
     "validate": {
-      "pattern": "^/v[0-9]+/[A-Za-z0-9_/-]+$"
+      "pattern": "^/v1/[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*$"
     }
   },
   {
@@ -23,14 +23,6 @@
       {
         "value": "POST",
         "label": "POST"
-      },
-      {
-        "value": "PUT",
-        "label": "PUT"
-      },
-      {
-        "value": "PATCH",
-        "label": "PATCH"
       },
       {
         "value": "DELETE",
@@ -81,5 +73,12 @@
     "label": "Body",
     "type": "any",
     "help": "JSON request body. Use the connection for authorization."
+  },
+  {
+    "name": "confirm",
+    "label": "Confirm",
+    "type": "boolean",
+    "default": false,
+    "help": "Required for monitor changes, job cancellation and webhook registration."
   }
 ]

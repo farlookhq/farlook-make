@@ -1,0 +1,24 @@
+{
+  "url": "/batch-extract",
+  "method": "POST",
+  "headers": {
+    "Idempotency-Key": "{{parameters.idempotency_key}}"
+  },
+  "type": "json",
+  "body": {
+    "urls": "{{parameters.urls}}",
+    "formats": "{{parameters.formats}}",
+    "include_raw_html": "{{parameters.include_raw_html}}"
+  },
+  "response": {
+    "output": {
+      "id": "{{body.job.id}}",
+      "type": "{{body.job.type}}",
+      "status": "{{body.job.status}}",
+      "credits_reserved": "{{body.job.credits_reserved}}",
+      "credits_charged": "{{body.job.credits_charged}}",
+      "created_at": "{{parseDate(body.job.created_at, \"YYYY-MM-DDTHH:mm:ssZ\")}}",
+      "updated_at": "{{parseDate(body.job.updated_at, \"YYYY-MM-DDTHH:mm:ssZ\")}}"
+    }
+  }
+}

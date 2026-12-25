@@ -1,0 +1,12 @@
+[
+  {
+    "name": "monitor_id",
+    "label": "Monitor ID",
+    "type": "text",
+    "required": true,
+    "help": "32-character monitor ID.",
+    "validate": {
+      "pattern": "^[a-f0-9]{32}$"
+    }
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "request_id": "example",
+  "usage": {
+    "credits": 1
+  },
+  "url": "https://farlook.example/",
+  "captured_at": "2024-08-12T12:00:00.000Z",
+  "markdown": "# Search the web.",
+  "timeline": [
+    "2026-01-01T00:00:00.000Z"
+  ],
+  "html": null,
+  "diff": null,
+  "from": null,
+  "to": null,
+  "title": null,
+  "author": null,
+  "publishedDate": null,
+  "summary": null,
+  "summarySource": null,
+  "highlights": null,
+  "highlightsSource": null,
+  "sample": null
+}

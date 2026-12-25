@@ -1,5 +1,5 @@
 {
-  "url": "https://farlook.dev/{{parameters.url}}",
+  "url": "https://farlook.dev/{{substring(parameters.url, 1)}}",
   "method": "{{parameters.method}}",
   "type": "text",
   "body": "{{parameters.body}}",
@@ -15,5 +15,12 @@
       "headers": "{{headers}}",
       "statusCode": "{{statusCode}}"
     }
+  },
+  "condition": "{{parameters.method === 'GET' || (parameters.method === 'POST' && (parameters.url === '/v1/search' || parameters.url === '/v1/extract' || parameters.url === '/v1/contents' || parameters.url === '/v1/rewind' || parameters.url === '/v1/map' || parameters.url === '/v1/crawl' || parameters.url === '/v1/batch-extract' || parameters.url === '/v1/research')) || (connection.allowWrites === true && parameters.confirm === true)}}",
+  "log": {
+    "sanitize": [
+      "request.headers.authorization",
+      "request.body"
+    ]
   }
 }

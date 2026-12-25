@@ -1,0 +1,78 @@
+[
+  {
+    "name": "limit",
+    "label": "Limit",
+    "type": "uinteger",
+    "required": true,
+    "help": "Limit Range: 1–100.",
+    "validate": {
+      "min": 1,
+      "max": 100
+    },
+    "default": 10
+  },
+  {
+    "name": "cursor",
+    "label": "Cursor",
+    "type": "text",
+    "required": false,
+    "help": "Use next_cursor from the preceding page.",
+    "validate": {
+      "pattern": "^[1-9][0-9]{0,18}$"
+    }
+  },
+  {
+    "name": "job_type",
+    "label": "Job type",
+    "type": "select",
+    "required": false,
+    "help": "Job type Choices: map, crawl, research, batch_extract.",
+    "options": [
+      {
+        "value": "map",
+        "label": "Map"
+      },
+      {
+        "value": "crawl",
+        "label": "Crawl"
+      },
+      {
+        "value": "research",
+        "label": "Research"
+      },
+      {
+        "value": "batch_extract",
+        "label": "Batch extract"
+      }
+    ]
+  },
+  {
+    "name": "status",
+    "label": "Status",
+    "type": "select",
+    "required": false,
+    "help": "Status Choices: pending, running, succeeded, failed, cancelled.",
+    "options": [
+      {
+        "value": "pending",
+        "label": "Pending"
+      },
+      {
+        "value": "running",
+        "label": "Running"
+      },
+      {
+        "value": "succeeded",
+        "label": "Succeeded"
+      },
+      {
+        "value": "failed",
+        "label": "Failed"
+      },
+      {
+        "value": "cancelled",
+        "label": "Cancelled"
+      }
+    ]
+  }
+]

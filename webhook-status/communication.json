@@ -1,0 +1,7 @@
+{
+  "url": "/jobs/{{encodeURL(parameters.job_id)}}/webhook",
+  "method": "GET",
+  "response": {
+    "output": "{{body}}"
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "name": "credits",
+    "label": "Credits",
+    "type": "number"
+  },
+  {
+    "name": "currency",
+    "label": "Currency",
+    "type": "text"
+  },
+  {
+    "name": "usd_balance_cents",
+    "label": "Usd balance cents",
+    "type": "number"
+  },
+  {
+    "name": "plan",
+    "label": "Plan",
+    "type": "text"
+  },
+  {
+    "name": "key_expires_at",
+    "label": "Key expires at",
+    "type": "any"
+  },
+  {
+    "name": "key_credit_limit",
+    "label": "Key credit limit",
+    "type": "number"
+  },
+  {
+    "name": "key_credits_used",
+    "label": "Key credits used",
+    "type": "number"
+  }
+]

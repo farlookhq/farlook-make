@@ -1,0 +1,12 @@
+{
+  "job": {
+    "id": "job_example",
+    "type": "crawl",
+    "status": "cancelled",
+    "credits_reserved": 3,
+    "credits_charged": 0,
+    "created_at": "2026-09-24T12:00:00+00:00",
+    "updated_at": "2026-09-24T12:00:00+00:00"
+  },
+  "cancelled": true
+}

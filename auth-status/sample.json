@@ -1,0 +1,8 @@
+{
+  "authenticated": true,
+  "scopes": [
+    "search"
+  ],
+  "key_expires_at": null,
+  "credits": null
+}

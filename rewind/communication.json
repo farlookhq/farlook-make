@@ -1,0 +1,18 @@
+{
+  "url": "/rewind",
+  "method": "POST",
+  "headers": {
+    "Idempotency-Key": "{{parameters.idempotency_key}}"
+  },
+  "type": "json",
+  "body": {
+    "url": "{{parameters.url}}",
+    "compareAsOf": "{{parameters.compare_as_of}}",
+    "formats": "{{if(parameters.format === 'markdown_html', split('markdown,html', ','), split(parameters.format, ','))}}",
+    "snapshotAsOf": "{{parameters.snapshot_as_of}}",
+    "{{...}}": "{{pick(parseJSON(ifempty(parameters.options_json, '{}')), 'summary', 'highlights')}}"
+  },
+  "response": {
+    "output": "{{body}}"
+  }
+}

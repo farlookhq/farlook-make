@@ -1,0 +1,16 @@
+{
+  "monitors": [
+    {
+      "id": "0123456789abcdef0123456789abcdef",
+      "url": "https://www.postgresql.org/docs/",
+      "interval_seconds": 3600,
+      "max_pages": 1,
+      "channels": [],
+      "status": "pending",
+      "checked_at": null,
+      "next_check_at": "2026-12-18T12:00:00Z",
+      "failures": 0,
+      "last_change": null
+    }
+  ]
+}

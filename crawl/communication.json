@@ -5,9 +5,8 @@
   "body": {
     "url": "{{parameters.url}}",
     "max_pages": "{{parameters.maxPages}}",
-    "formats": [
-      "markdown"
-    ]
+    "formats": "{{parameters.formats}}",
+    "include_raw_html": "{{parameters.include_raw_html}}"
   },
   "response": {
     "output": {
@@ -19,5 +18,8 @@
       "created_at": "{{parseDate(body.job.created_at, \"YYYY-MM-DDTHH:mm:ssZ\")}}",
       "updated_at": "{{parseDate(body.job.updated_at, \"YYYY-MM-DDTHH:mm:ssZ\")}}"
     }
+  },
+  "headers": {
+    "Idempotency-Key": "{{parameters.idempotency_key}}"
   }
 }

@@ -1,0 +1,88 @@
+[
+  {
+    "name": "limit",
+    "label": "Limit",
+    "type": "uinteger",
+    "required": true,
+    "help": "Limit Range: 1–100.",
+    "validate": {
+      "min": 1,
+      "max": 100
+    },
+    "default": 10
+  },
+  {
+    "name": "cursor",
+    "label": "Cursor",
+    "type": "text",
+    "required": false,
+    "help": "Use next_cursor from the preceding page.",
+    "validate": {
+      "pattern": "^[1-9][0-9]{0,18}$"
+    }
+  },
+  {
+    "name": "operation",
+    "label": "Operation",
+    "type": "select",
+    "required": false,
+    "help": "Operation Choices: search_basic, search_advanced, extract, map, crawl, research, batch_extract, website_to_markdown, ai_readiness, rewind, contents.",
+    "options": [
+      {
+        "value": "search_basic",
+        "label": "Search basic"
+      },
+      {
+        "value": "search_advanced",
+        "label": "Search advanced"
+      },
+      {
+        "value": "extract",
+        "label": "Extract"
+      },
+      {
+        "value": "map",
+        "label": "Map"
+      },
+      {
+        "value": "crawl",
+        "label": "Crawl"
+      },
+      {
+        "value": "research",
+        "label": "Research"
+      },
+      {
+        "value": "batch_extract",
+        "label": "Batch extract"
+      },
+      {
+        "value": "website_to_markdown",
+        "label": "Website to markdown"
+      },
+      {
+        "value": "ai_readiness",
+        "label": "Ai readiness"
+      },
+      {
+        "value": "rewind",
+        "label": "Rewind"
+      },
+      {
+        "value": "contents",
+        "label": "Contents"
+      }
+    ]
+  },
+  {
+    "name": "status_code",
+    "label": "Status code",
+    "type": "uinteger",
+    "required": false,
+    "help": "Status code Range: 100–599.",
+    "validate": {
+      "min": 100,
+      "max": 599
+    }
+  }
+]

@@ -3,5 +3,12 @@
   "url": "https://example.org/",
   "content": "Example",
   "score": 1,
-  "engine": "web"
+  "engine": "web",
+  "request_id": "example_request",
+  "representations": {
+    "markdown": "# PostgreSQL documentation\\n\\n..."
+  },
+  "usage": {
+    "credits": 2
+  }
 }

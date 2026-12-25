@@ -1,0 +1,9 @@
+{
+  "credits": 1000,
+  "currency": "USD",
+  "usd_balance_cents": 0,
+  "plan": "free",
+  "key_expires_at": null,
+  "key_credit_limit": 500,
+  "key_credits_used": 25
+}

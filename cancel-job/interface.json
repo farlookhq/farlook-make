@@ -1,0 +1,12 @@
+[
+  {
+    "name": "job",
+    "label": "Job",
+    "type": "any"
+  },
+  {
+    "name": "cancelled",
+    "label": "Cancelled",
+    "type": "boolean"
+  }
+]

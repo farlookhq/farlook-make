@@ -5,5 +5,62 @@
     "type": "url",
     "required": true,
     "help": "Enter a public HTTP or HTTPS URL without credentials."
+  },
+  {
+    "name": "snapshot_as_of",
+    "label": "Snapshot as of",
+    "type": "text",
+    "required": false,
+    "help": "UTC cutoff: YYYY-MM-DD or YYYY-MM-DDTHH:mm:ss.000Z."
+  },
+  {
+    "name": "include_raw_html",
+    "label": "Include raw html",
+    "type": "boolean",
+    "default": false
+  },
+  {
+    "name": "idempotency_key",
+    "label": "Idempotency key",
+    "type": "text",
+    "required": false,
+    "help": "Reuse only when retrying an identical request.",
+    "validate": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    }
+  },
+  {
+    "name": "formats",
+    "label": "Output formats",
+    "type": "select",
+    "multiple": true,
+    "required": true,
+    "default": [
+      "markdown"
+    ],
+    "options": [
+      {
+        "label": "MARKDOWN",
+        "value": "markdown"
+      },
+      {
+        "label": "HTML",
+        "value": "html"
+      },
+      {
+        "label": "TEXT",
+        "value": "text"
+      }
+    ],
+    "validate": {
+      "minItems": 1,
+      "maxItems": 3
+    }
+  },
+  {
+    "name": "options_json",
+    "label": "Options JSON",
+    "type": "text",
+    "help": "JSON object for summary, highlights, schema. Summary and highlights require an archived Markdown capture."
   }
 ]

@@ -2,5 +2,20 @@
   "request_id": "example",
   "url": "https://example.org/",
   "title": "Example Domain",
-  "markdown": "# Example Domain"
+  "markdown": "# Example Domain",
+  "data": [
+    {
+      "url": "https://www.postgresql.org/about/",
+      "title": "About PostgreSQL",
+      "description": null,
+      "links": {
+        "internal": [],
+        "external": []
+      },
+      "content": {
+        "markdown": "# About PostgreSQL",
+        "text": "About PostgreSQL"
+      }
+    }
+  ]
 }

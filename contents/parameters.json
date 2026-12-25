@@ -1,0 +1,48 @@
+[
+  {
+    "name": "ids",
+    "label": "Ids",
+    "type": "array",
+    "required": true,
+    "help": "1 to 10 public URLs to read from the archive.",
+    "spec": {
+      "type": "url",
+      "label": "URL"
+    },
+    "validate": {
+      "minItems": 1,
+      "maxItems": 10
+    }
+  },
+  {
+    "name": "snapshot_as_of",
+    "label": "Snapshot as of",
+    "type": "text",
+    "required": true,
+    "help": "UTC cutoff: YYYY-MM-DD or YYYY-MM-DDTHH:mm:ss.000Z."
+  },
+  {
+    "name": "text",
+    "label": "Text",
+    "type": "boolean",
+    "required": true,
+    "help": "Include archived text.",
+    "default": true
+  },
+  {
+    "name": "idempotency_key",
+    "label": "Idempotency key",
+    "type": "text",
+    "required": false,
+    "help": "Reuse only when retrying an identical request.",
+    "validate": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    }
+  },
+  {
+    "name": "options_json",
+    "label": "Options JSON",
+    "type": "text",
+    "help": "JSON object for summary, highlights. Summary and highlights require an archived Markdown capture."
+  }
+]

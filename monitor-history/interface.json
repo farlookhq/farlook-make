@@ -1,0 +1,12 @@
+[
+  {
+    "name": "changes",
+    "label": "Changes",
+    "type": "any"
+  },
+  {
+    "name": "next_before",
+    "label": "Next before",
+    "type": "any"
+  }
+]

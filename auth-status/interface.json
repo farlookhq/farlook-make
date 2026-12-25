@@ -1,0 +1,22 @@
+[
+  {
+    "name": "authenticated",
+    "label": "Authenticated",
+    "type": "boolean"
+  },
+  {
+    "name": "scopes",
+    "label": "Scopes",
+    "type": "any"
+  },
+  {
+    "name": "key_expires_at",
+    "label": "Key expires at",
+    "type": "any"
+  },
+  {
+    "name": "credits",
+    "label": "Credits",
+    "type": "any"
+  }
+]

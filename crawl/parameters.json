@@ -17,5 +17,49 @@
       "max": 20
     },
     "help": "Enter a value between 1 and 20."
+  },
+  {
+    "name": "idempotency_key",
+    "label": "Idempotency key",
+    "type": "text",
+    "required": false,
+    "help": "Reuse only when retrying an identical request.",
+    "validate": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    }
+  },
+  {
+    "name": "formats",
+    "label": "Output formats",
+    "type": "select",
+    "multiple": true,
+    "required": true,
+    "default": [
+      "markdown"
+    ],
+    "options": [
+      {
+        "label": "MARKDOWN",
+        "value": "markdown"
+      },
+      {
+        "label": "HTML",
+        "value": "html"
+      },
+      {
+        "label": "TEXT",
+        "value": "text"
+      }
+    ],
+    "validate": {
+      "minItems": 1,
+      "maxItems": 3
+    }
+  },
+  {
+    "name": "include_raw_html",
+    "label": "Include raw HTML",
+    "type": "boolean",
+    "default": false
   }
 ]
