@@ -1,0 +1,44 @@
+[
+  {
+    "name": "category",
+    "label": "Category",
+    "type": "select",
+    "required": false,
+    "help": "Filter by category ID.",
+    "options": "rpc://dataCategories"
+  },
+  {
+    "name": "platform",
+    "label": "Platform",
+    "type": "select",
+    "required": false,
+    "help": "Filter by platform ID.",
+    "options": "rpc://dataPlatforms"
+  },
+  {
+    "name": "q",
+    "label": "Q",
+    "type": "text",
+    "required": false,
+    "help": "Search the catalog."
+  },
+  {
+    "name": "limit",
+    "label": "Limit",
+    "type": "uinteger",
+    "required": false,
+    "help": "Page size, 1–100.",
+    "default": 10,
+    "validate": {
+      "min": 1,
+      "max": 100
+    }
+  },
+  {
+    "name": "cursor",
+    "label": "Cursor",
+    "type": "text",
+    "required": false,
+    "help": "Catalog next_cursor with the same filters."
+  }
+]

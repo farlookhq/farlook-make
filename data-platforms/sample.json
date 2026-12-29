@@ -1,0 +1,12 @@
+{
+  "data": [
+    {
+      "id": "twitter",
+      "name": "X"
+    }
+  ],
+  "pagination": {
+    "has_more": false,
+    "next_cursor": null
+  }
+}

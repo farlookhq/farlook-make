@@ -26,7 +26,7 @@
     "label": "Operation",
     "type": "select",
     "required": false,
-    "help": "Operation Choices: search_basic, search_advanced, extract, map, crawl, research, batch_extract, website_to_markdown, ai_readiness, rewind, contents.",
+    "help": "Operation Choices: search_basic, search_advanced, extract, map, crawl, research, batch_extract, website_to_markdown, ai_readiness, social, data, rewind, contents.",
     "options": [
       {
         "value": "search_basic",
@@ -63,6 +63,14 @@
       {
         "value": "ai_readiness",
         "label": "Ai readiness"
+      },
+      {
+        "value": "social",
+        "label": "Social"
+      },
+      {
+        "value": "data",
+        "label": "Data"
       },
       {
         "value": "rewind",

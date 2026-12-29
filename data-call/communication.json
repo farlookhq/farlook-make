@@ -1,0 +1,19 @@
+{
+  "url": "/data/{{encodeURL(parameters.platform)}}/{{encodeURL(parameters.method)}}",
+  "method": "POST",
+  "response": {
+    "output": "{{body}}"
+  },
+  "type": "text",
+  "body": "{{parameters.params_json}}",
+  "headers": {
+    "Content-Type": "application/json",
+    "Idempotency-Key": "{{parameters.idempotency_key}}"
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.authorization",
+      "request.body"
+    ]
+  }
+}

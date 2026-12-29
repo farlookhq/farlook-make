@@ -27,10 +27,17 @@ class ModuleTests(unittest.TestCase):
 
     def test_modules(self):
         modules = read("modules")
-        self.assertEqual(len(modules), 22)
+        self.assertEqual(len(modules), 28)
         for name in modules:
             with self.subTest(module=name):
-                params = {p["name"] for p in read(name + "/parameters")}
+                def names(fields):
+                    for field in fields:
+                        yield field["name"]
+                        options = field.get("options")
+                        if isinstance(options, dict):
+                            yield from names(options.get("nested", []))
+
+                params = set(names(read(name + "/parameters")))
                 comm = read(name + "/communication")
                 self.assertEqual(
                     set(re.findall(r"parameters\.(\w+)", json.dumps(comm))), params
@@ -47,6 +54,17 @@ class ModuleTests(unittest.TestCase):
                         )
                     else:
                         self.assertEqual(set(output), fields)
+
+    def test_catalog_options(self):
+        platform = read("data-call/parameters")[0]
+        self.assertEqual(platform["options"]["store"], "rpc://dataPlatforms")
+        self.assertEqual(platform["options"]["nested"][0]["options"], "rpc://dataMethods")
+        self.assertEqual(read("rpc/dataMethods")["qs"]["platform"], "{{parameters.platform}}")
+        for kind in ["Categories", "Platforms", "Methods"]:
+            rpc = read("rpc/data" + kind)
+            self.assertEqual(rpc["method"], "GET")
+            self.assertEqual(rpc["url"], "/data/" + kind.lower())
+            self.assertIn("next_cursor", rpc["pagination"]["qs"]["cursor"])
 
     def test_limits(self):
         for name, maximum in [("search", 10), ("crawl", 20)]:
@@ -68,6 +86,12 @@ class ModuleTests(unittest.TestCase):
 
     def test_routes(self):
         expected = {
+            "data-categories": ("GET", "/data/categories"),
+            "data-platforms": ("GET", "/data/platforms"),
+            "data-methods": ("GET", "/data/methods"),
+            "data-platform": ("GET", "/data/platforms/{id}"),
+            "data-method": ("GET", "/data/methods/{id}/{id}"),
+            "data-call": ("POST", "/data/{id}/{id}"),
             "search": ("POST", "/search"),
             "extract": ("POST", "/extract"),
             "map": ("POST", "/map"),
@@ -105,7 +129,7 @@ class ModuleTests(unittest.TestCase):
             ):
                 self.assertIn("connection.allowWrites === true", comm["condition"])
                 self.assertIn("parameters.confirm === true", comm["condition"])
-        self.assertEqual(len(expected), 21)
+        self.assertEqual(len(expected), 27)
 
     def test_secrets(self):
         for slug in ("register-webhook", "create-monitor"):

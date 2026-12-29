@@ -1,0 +1,12 @@
+{
+  "data": [
+    {
+      "id": "twitter.search",
+      "available": true
+    }
+  ],
+  "pagination": {
+    "has_more": false,
+    "next_cursor": null
+  }
+}

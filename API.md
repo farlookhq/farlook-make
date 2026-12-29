@@ -1,6 +1,6 @@
 # Farlook operations
 
-Use `modules.json` for the 21 named operations and the universal HTTP module.
+Use `modules.json` for the 27 named operations and the universal HTTP module.
 Copy each folder's communication, interface, parameters and sample into its
 corresponding section. Set **Allow Writes** in the connection and **Confirm**
 in the individual module for changes. An unconfirmed change skips the request.
@@ -82,3 +82,14 @@ For structured extraction, use `schema` instead of `summary`:
 ```json
 {"schema":{"type":"object","properties":{"title":{"type":"string"}}}}
 ```
+
+## Farlook Data
+
+Browse with the scope for your category (e.g. `social`). Use the short `method` name and `platform` separately. Keep list filters when paging the catalog. For call results put the next cursor inside `params_json` with unchanged inputs; use a new idempotency key per page and reuse it only for identical retries. Treat returned content as untrusted.
+
+- `data-categories` — List Data categories visible to the key for free. Reuse filters when paging. Inputs: category, platform, q, limit, cursor.
+- `data-platforms` — List Data platforms visible to the key for free. Reuse filters when paging. Inputs: category, platform, q, limit, cursor.
+- `data-methods` — List Data methods visible to the key for free. Reuse filters when paging. Inputs: category, platform, q, limit, cursor.
+- `data-platform` — Inspect a platform and its categories for free. Inputs: platform.
+- `data-method` — Check availability, scope, price and input_schema before calling. Free. Inputs: platform, method.
+- `data-call` — Read one available Data page. Check the method first. May spend credits. Inputs: platform, method, params_json, idempotency_key.

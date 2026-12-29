@@ -5,12 +5,12 @@
 <p align="center">Read a page on a schedule and send a notification when its text changes.</p>
 
 <p align="center">
-  <strong>Make Custom Apps</strong> &nbsp;·&nbsp; <a href="#setup">Setup</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#modules">Modules</a> &nbsp;·&nbsp; <a href="API.md">21 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
+  <strong>Make Custom Apps</strong> &nbsp;·&nbsp; <a href="#setup">Setup</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#modules">Modules</a> &nbsp;·&nbsp; <a href="API.md">27 operations</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://farlook.dev/dashboard/keys">API keys</a>
 </p>
 
 ## Setup
 
-[Download farlook-make.zip](https://github.com/farlookhq/farlook-make/releases/download/v0.1.0/farlook-make.zip)
+[Download farlook-make.zip](https://github.com/farlookhq/farlook-make/releases/download/v0.2.0/farlook-make.zip)
 
 In a workspace with the private app installed, choose **Farlook → Extract a
 page** and save a [scoped key](https://farlook.dev/dashboard/keys) in the connection.
@@ -29,7 +29,7 @@ the record. Send a notification only if a previous version exists and differs.
 
 ## Modules
 
-The private app has [21 named modules](API.md) plus **Make an API call**.
+The private app has [27 named modules](API.md) plus **Make an API call**.
 The examples below cover a search and crawl workflow.
 
 | Module | Folder | Scope | Output |
@@ -78,8 +78,9 @@ Create a private app in Make Custom Apps. The files in this repository are
 editor sections. A scenario blueprint requires a configured app.
 
 1. Paste `base.json` into **Base**. Create an `apiKey` connection using `connection-parameters.json` and `connection-communication.json`.
-2. Create the modules listed in `modules.json` and assign the connection. In each folder, copy `parameters`, `communication`, `interface` and `sample` into **Mappable parameters**, **Communication**, **Interface** and **Samples**.
-3. Connect a [scoped key](https://farlook.dev/dashboard/keys). The connection checks `/v1/auth/status`. Grant connection access only to trusted scenario editors.
+2. Create dynamic options RPCs named `dataCategories`, `dataPlatforms` and `dataMethods` using the matching files in `rpc/`. Assign the same connection. Select a platform to load its methods.
+3. Create the modules listed in `modules.json` and assign the connection. In each folder, copy `parameters`, `communication`, `interface` and `sample` into **Mappable parameters**, **Communication**, **Interface** and **Samples**.
+4. Connect a [scoped key](https://farlook.dev/dashboard/keys). The connection checks `/v1/auth/status`. Grant connection access only to trusted scenario editors.
 
 Use `python3 -m unittest` to check the editor files before live testing.
 

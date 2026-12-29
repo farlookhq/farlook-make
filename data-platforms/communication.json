@@ -1,0 +1,14 @@
+{
+  "url": "/data/platforms",
+  "method": "GET",
+  "response": {
+    "output": "{{body}}"
+  },
+  "qs": {
+    "category": "{{parameters.category}}",
+    "platform": "{{parameters.platform}}",
+    "q": "{{parameters.q}}",
+    "limit": "{{parameters.limit}}",
+    "cursor": "{{parameters.cursor}}"
+  }
+}

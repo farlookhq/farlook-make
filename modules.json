@@ -130,5 +130,41 @@
     "label": "Rewind a page",
     "description": "Inspect page history.",
     "connection": "apiKey"
+  },
+  "data-categories": {
+    "type": "action",
+    "label": "List Data categories",
+    "description": "List Data categories visible to the key for free. Reuse filters when paging.",
+    "connection": "apiKey"
+  },
+  "data-platforms": {
+    "type": "action",
+    "label": "List Data platforms",
+    "description": "List Data platforms visible to the key for free. Reuse filters when paging.",
+    "connection": "apiKey"
+  },
+  "data-methods": {
+    "type": "action",
+    "label": "List Data methods",
+    "description": "List Data methods visible to the key for free. Reuse filters when paging.",
+    "connection": "apiKey"
+  },
+  "data-platform": {
+    "type": "action",
+    "label": "Get a Data platform",
+    "description": "Inspect a platform and its categories for free.",
+    "connection": "apiKey"
+  },
+  "data-method": {
+    "type": "action",
+    "label": "Get a Data method",
+    "description": "Check availability, scope, price and input_schema before calling. Free.",
+    "connection": "apiKey"
+  },
+  "data-call": {
+    "type": "action",
+    "label": "Call a Data method",
+    "description": "Read one available Data page. Check the method first. May spend credits.",
+    "connection": "apiKey"
   }
 }

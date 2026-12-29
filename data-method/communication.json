@@ -1,0 +1,7 @@
+{
+  "url": "/data/methods/{{encodeURL(parameters.platform)}}/{{encodeURL(parameters.method)}}",
+  "method": "GET",
+  "response": {
+    "output": "{{body}}"
+  }
+}

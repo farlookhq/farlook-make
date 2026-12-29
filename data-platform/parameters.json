@@ -1,0 +1,13 @@
+[
+  {
+    "name": "platform",
+    "label": "Platform",
+    "type": "select",
+    "required": true,
+    "help": "Platform ID from the catalog.",
+    "validate": {
+      "pattern": "^[a-z][a-z0-9_]{0,39}$"
+    },
+    "options": "rpc://dataPlatforms"
+  }
+]

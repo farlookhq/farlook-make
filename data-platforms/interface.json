@@ -1,0 +1,12 @@
+[
+  {
+    "name": "data",
+    "label": "Data",
+    "type": "any"
+  },
+  {
+    "name": "pagination",
+    "label": "Pagination",
+    "type": "collection"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "request_id": "example",
+  "data": [
+    {
+      "id": "1"
+    }
+  ],
+  "usage": {
+    "credits": 2
+  },
+  "pagination": {
+    "has_more": false,
+    "next_cursor": null
+  },
+  "meta": {
+    "cached": false
+  }
+}

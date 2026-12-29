@@ -1,0 +1,7 @@
+{
+  "url": "/data/platforms/{{encodeURL(parameters.platform)}}",
+  "method": "GET",
+  "response": {
+    "output": "{{body}}"
+  }
+}

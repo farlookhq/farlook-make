@@ -1,0 +1,27 @@
+[
+  {
+    "name": "request_id",
+    "label": "Request_Id",
+    "type": "text"
+  },
+  {
+    "name": "data",
+    "label": "Data",
+    "type": "any"
+  },
+  {
+    "name": "usage",
+    "label": "Usage",
+    "type": "collection"
+  },
+  {
+    "name": "pagination",
+    "label": "Pagination",
+    "type": "collection"
+  },
+  {
+    "name": "meta",
+    "label": "Meta",
+    "type": "collection"
+  }
+]

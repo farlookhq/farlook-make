@@ -1,0 +1,12 @@
+{
+  "data": [
+    {
+      "id": "social",
+      "name": "Social"
+    }
+  ],
+  "pagination": {
+    "has_more": false,
+    "next_cursor": null
+  }
+}

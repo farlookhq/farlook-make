@@ -1,0 +1,21 @@
+{
+  "url": "/data/platforms",
+  "method": "GET",
+  "qs": {
+    "limit": 100
+  },
+  "response": {
+    "limit": 500,
+    "iterate": "{{body.data}}",
+    "output": {
+      "label": "{{item.name}}",
+      "value": "{{item.id}}"
+    }
+  },
+  "pagination": {
+    "qs": {
+      "cursor": "{{body.pagination.next_cursor}}"
+    },
+    "condition": "{{body.pagination.has_more}}"
+  }
+}
